@@ -1,0 +1,37 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    overflow: hidden;
+}
+#mycanvas{
+    width:100vw;
+    height : 100vh;
+    border:2px solid black;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background-image: url("bg2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.score-h1{
+    color: white;
+    position: absolute;
+    top: 4%;
+    left: 3%;
+    font-size: 56px;
+}
+.gameOver{
+    color: white;
+    position: absolute;
+    left: 40%;
+    top: 4%;
+    font-size: 0px;
+    transition: all ease-in-out 0.4s;
+}
+
+
